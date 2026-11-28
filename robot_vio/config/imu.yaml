@@ -1,0 +1,10 @@
+# Kalibr IMU noise model (continuous-time units).
+# Placeholder values typical of a consumer MEMS IMU (e.g. BMI088 / ICM-42688).
+# Replace with Allan-variance results (`vio.sh allan`), then inflate by ~2-5x
+# for Kalibr/OpenVINS to account for vibration and temperature drift.
+rostopic: /imu0
+update_rate: 200.0                     # [Hz]
+accelerometer_noise_density: 2.0e-3    # [m/s^2/sqrt(Hz)]
+accelerometer_random_walk: 3.0e-4      # [m/s^3/sqrt(Hz)]
+gyroscope_noise_density: 1.7e-4        # [rad/s/sqrt(Hz)]
+gyroscope_random_walk: 2.0e-5          # [rad/s^2/sqrt(Hz)]
