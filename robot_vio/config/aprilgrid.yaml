@@ -1,0 +1,8 @@
+# Kalibr Aprilgrid target. Measure YOUR printed board and edit tagSize.
+# Generate a printable PDF inside the container:
+#   kalibr_create_target_pdf --type apriltag --nx 6 --ny 6 --tsize 0.088 --tspace 0.3
+target_type: 'aprilgrid'
+tagCols: 6
+tagRows: 6
+tagSize: 0.088      # tag edge length [m]
+tagSpacing: 0.3     # gap / tagSize
